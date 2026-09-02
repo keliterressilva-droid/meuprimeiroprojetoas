@@ -1,23 +1,83 @@
-.card-bike {
-  background-color: #f4f4f4;
-  border-radius: 8px;
-  padding: 16px;
-  max-width: 300px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.hero {
+  background-color: #1e3a8a;
+  color: #ffffff;
   text-align: center;
-  font-family: sans-serif;
+  padding: 40px 20px;
 }
 
-.card-bike img {
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+
+.card-img {
   width: 100%;
-  border-radius: 4px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
 }
 
-.card-bike button {
+.card h2 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin-bottom: 16px;
+}
+
+.card ul {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.card li {
+  margin-bottom: 10px;
+  padding-left: 8px;
+  border-left: 4px solid #2563eb;
+}
+
+/* Botão de navegação para outra página */
+.btn {
+  display: inline-block;
   background-color: #2563eb;
-  color: white;
-  border: none;
-  padding: 8px 16px;
-  border-radius: 4px;
-  cursor: pointer;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.2s ease;
 }
 
+.btn:hover {
+  background-color: #1d4ed8;
+}
