@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.hero {
+  background-color: #0f766e;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  max-width: 650px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+
+.card-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  color: #0f766e;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin-bottom: 20px;
+}
+
+/* Grid com os cards de benefícios */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.benefit-item {
+  background-color: #f0fdf4;
+  border-left: 4px solid #10b981;
+  padding: 14px;
+  border-radius: 4px;
+}
+
+.benefit-item h3 {
+  color: #047857;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.benefit-item p {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+/* Botão de navegação */
+.btn {
+  display: inline-block;
+  background-color: #0f766e;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #115e59;
+}
+
+/* Estilo alternativo para botão de voltar */
+.btn-secondary {
+  background-color: #4b5563;
+}
+
+.btn-secondary:hover {
+  background-color: #374151;
+}
